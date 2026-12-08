@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rheayang6002-droid.github.io/portfolio-static/sitemap.xml

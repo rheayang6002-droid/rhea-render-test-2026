@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="google-site-verification" content="z814q7G7uHU9DDJcGbTHSVm4b7uFYS7fdd61J0uQeLg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Rhea Mae Uyangurin | BS Information Technology Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Rhea Mae Uyangurin, a BS Information Technology student showcasing technical skills, web development work, and software projects." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F8F5EF" />
+    <link rel="canonical" href="https://rheayang6002-droid.github.io/portfolio-static/" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rheayang6002-droid.github.io/portfolio-static/" />
+    <meta property="og:title" content="Rhea Mae Uyangurin | BS Information Technology Portfolio" />
+    <meta property="og:description"
+        content="Portfolio of Rhea Mae Uyangurin, a BS Information Technology student showcasing technical skills, web development work, and software projects." />
+    <meta property="og:image"
+        content="https://rheayang6002-droid.github.io/portfolio-static/assets/images/about-portrait.jpg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
+    <meta property="og:image:alt" content="Portrait of Rhea Mae Uyangurin, BS Information Technology student" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Rhea Mae Uyangurin | BS Information Technology Portfolio" />
+    <meta name="twitter:description"
+        content="Portfolio of Rhea Mae Uyangurin, a BS Information Technology student showcasing technical skills, web development work, and software projects." />
+    <meta name="twitter:image"
+        content="https://rheayang6002-droid.github.io/portfolio-static/assets/images/about-portrait.jpg" />
+    <meta name="twitter:image:alt" content="Portrait of Rhea Mae Uyangurin, BS Information Technology student" />
+
+    <!-- Apply stored color theme before paint to prevent flash -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('appearance') || 'system';
+                var prefersDark =
+                    window.matchMedia &&
+                    window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (
+                    stored === 'dark' ||
+                    (stored === 'system' && prefersDark)
+                ) {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) { }
+        })();
+    </script>
+
+    <link rel="icon" href="assets/icons/favicon.ico" sizes="any" />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Italianno&family=Manrope:wght@500;600;700&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link visually-hidden">
+        Skip to main content
+    </a>
+
+    <div class="page-shell">
+        <!-- Fixed Photographic Desk Backdrop & Warm Japandi Wash -->
+        <div aria-hidden="true" class="backdrop-fixed">
+            <img src="assets/images/desk-backdrop.jpg" alt="" width="1920" height="1080" decoding="async"
+                class="backdrop-photo" />
+            <div class="backdrop-wash"></div>
+            <div class="backdrop-glow-tl"></div>
+            <div class="backdrop-glow-tr"></div>
+            <div class="paper-grain"></div>
+        </div>
+
+        <!-- Compact Icon-Only Floating Glass Sidebar (Desktop) -->
+        <aside aria-label="Portfolio navigation sidebar" class="sidebar-desktop">
+            <div class="sidebar-top">
+                <a href="#home" data-tooltip="Rhea Mae Uyangurin" aria-label="Rhea Mae Uyangurin — Home"
+                    class="sidebar-avatar has-tooltip">
+                    RM
+                </a>
+                <svg class="sidebar-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                        d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+                </svg>
+            </div>
+
+            <nav aria-label="Primary" class="sidebar-nav">
+                <ul>
+                    <li class="sidebar-item is-active" data-nav="home">
+                        <span class="sidebar-active-bar" aria-hidden="true"></span>
+                        <a href="#home" aria-label="Home" aria-current="location" data-tooltip="Home"
+                            class="sidebar-link has-tooltip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                                <path
+                                    d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li class="sidebar-item" data-nav="projects">
+                        <span class="sidebar-active-bar" aria-hidden="true"></span>
+                        <a href="#projects" aria-label="Projects" data-tooltip="Projects"
+                            class="sidebar-link has-tooltip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
+                                <path d="M8 10v4" />
+                                <path d="M12 10v2" />
+                                <path d="M16 10v6" />
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li class="sidebar-item" data-nav="about">
+                        <span class="sidebar-active-bar" aria-hidden="true"></span>
+                        <a href="#about" aria-label="About" data-tooltip="About" class="sidebar-link has-tooltip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li class="sidebar-item" data-nav="skills">
+                        <span class="sidebar-active-bar" aria-hidden="true"></span>
+                        <a href="#skills" aria-label="Skills" data-tooltip="Skills" class="sidebar-link has-tooltip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m18 16 4-4-4-4" />
+                                <path d="m6 8-4 4 4 4" />
+                                <path d="m14.5 4-5 16" />
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li class="sidebar-item" data-nav="certificates">
+                        <span class="sidebar-active-bar" aria-hidden="true"></span>
+                        <a href="#certificates" aria-label="Certificates" data-tooltip="Certificates"
+                            class="sidebar-link has-tooltip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+                                <circle cx="12" cy="8" r="6" />
+                            </svg>
+                        </a>
+                    </li>
+
+                    <li class="sidebar-item" data-nav="contact">
+                        <span class="sidebar-active-bar" aria-hidden="true"></span>
+                        <a href="#contact" aria-label="Contact" data-tooltip="Contact" class="sidebar-link has-tooltip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                                <path d="m21.854 2.147-10.94 10.939" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <span class="sidebar-divider" aria-hidden="true"></span>
+
+                <a href="mailto:rheamaeuyangurin@gmail.com" aria-label="Email" data-tooltip="Email"
+                    class="sidebar-social-link has-tooltip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <rect width="20" height="16" x="2" y="4" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                </a>
+
+                <div role="group" aria-label="Color theme" class="theme-toggle-pill">
+                    <button type="button" data-theme-set="light" aria-label="Switch to light mode" aria-pressed="true"
+                        class="theme-btn is-active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                    </button>
+                    <button type="button" data-theme-set="dark" aria-label="Switch to dark mode" aria-pressed="false"
+                        class="theme-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Mobile & Tablet Top Frosted Glass Header -->
+        <header class="mobile-header">
+            <nav aria-label="Mobile navigation" class="mobile-nav-bar glass-surface">
+                <a href="#home" class="mobile-brand">
+                    <span class="mobile-brand-avatar">RM</span>
+                    <span class="mobile-brand-name">Rhea Mae</span>
+                </a>
+
+                <div class="mobile-actions">
+                    <button type="button" id="mobile-theme-toggle" aria-label="Toggle color theme"
+                        class="mobile-icon-btn">
+                        <svg id="mobile-theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                        <svg id="mobile-theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true" hidden>
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                    </button>
+
+                    <button type="button" id="mobile-menu-toggle" aria-expanded="false"
+                        aria-controls="mobile-drawer-nav" aria-label="Open navigation menu" class="mobile-icon-btn">
+                        <svg id="mobile-menu-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <line x1="4" x2="20" y1="12" y2="12" />
+                            <line x1="4" x2="20" y1="6" y2="6" />
+                            <line x1="4" x2="20" y1="18" y2="18" />
+                        </svg>
+                        <svg id="mobile-menu-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true" hidden>
+                            <path d="M18 6 6 18" />
+                            <path d="m6 6 12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <div id="mobile-drawer-nav" class="mobile-drawer glass-surface" hidden>
+                <ul>
+                    <li>
+                        <a href="#home" class="mobile-drawer-link is-active" data-nav-mobile="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#projects" class="mobile-drawer-link" data-nav-mobile="projects">Projects</a>
+                    </li>
+                    <li>
+                        <a href="#about" class="mobile-drawer-link" data-nav-mobile="about">About</a>
+                    </li>
+                    <li>
+                        <a href="#skills" class="mobile-drawer-link" data-nav-mobile="skills">Skills</a>
+                    </li>
+                    <li>
+                        <a href="#certificates" class="mobile-drawer-link"
+                            data-nav-mobile="certificates">Certificates</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="mobile-drawer-link" data-nav-mobile="contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <main id="main-content" tabindex="-1">
+                <!-- ======================================================
+                         1. HERO SECTION
+                         ====================================================== -->
+                <section id="home" class="hero-section">
+                    <h1 class="visually-hidden">
+                        Rhea Mae Uyangurin — BS INFORMATION TECHNOLOGY
+                        Portfolio
+                    </h1>
+
+                    <div class="container hero-container">
+                        <div class="hero-top-bar anim-hero-top">
+                            <div class="availability-pill glass-surface">
+                                <span class="availability-dot" aria-hidden="true"></span>
+                                <span class="availability-text">
+                                    Available for opportunities
+                                </span>
+                            </div>
+
+                            <a href="#contact" class="btn btn-primary hero-connect-btn">
+                                <span>Let's Connect</span>
+                                <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 12h14" />
+                                    <path d="m12 5 7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <div class="hero-stage">
+                            <div class="hero-composition">
+                                <p class="hero-script-name anim-hero-script" aria-hidden="true">
+                                    Rhea Mae's
+                                </p>
+
+                                <p class="hero-degree-label anim-hero-degree">
+                                    BS INFORMATION TECHNOLOGY
+                                </p>
+
+                                <div aria-hidden="true" class="hero-display-wrap anim-hero-display">
+                                    <p class="hero-display-word">
+                                        PORTFOLIO
+                                    </p>
+                                </div>
+
+                                <div class="hero-portrait-wrap anim-hero-portrait">
+                                    <img src="assets/images/hero-portrait.png" alt="Portrait of Rhea Mae Uyangurin"
+                                        width="640" height="820" fetchpriority="high" decoding="async"
+                                        class="hero-portrait-img" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-intro-strip glass-surface anim-hero-intro">
+                            <div>
+                                <p class="hero-intro-meta">
+                                    Aspiring Software Developer &middot;
+                                    Punta Piape, Padada, Davao del Sur
+                                </p>
+                                <p class="hero-intro-tagline">
+                                    Turning ideas into innovative solutions
+                                    through code. Passionate about building
+                                    efficient, user-centered systems.
+                                </p>
+                            </div>
+
+                            <div class="hero-cta-group">
+                                <a href="#projects" class="btn btn-primary">
+                                    <span>View Projects</span>
+                                    <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M5 12h14" />
+                                        <path d="m12 5 7 7-7 7" />
+                                    </svg>
+                                </a>
+                                <a href="#contact" class="btn btn-outline">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect width="20" height="16" x="2" y="4" rx="2" />
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                    </svg>
+                                    <span>Contact Me</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Ambient Glassmorphism Sections -->
+                <div class="ambient-sections">
+                    <div aria-hidden="true" class="ambient-blobs">
+                        <div class="blob blob-1"></div>
+                        <div class="blob blob-2"></div>
+                        <div class="blob blob-3"></div>
+                        <div class="blob blob-4"></div>
+                        <div class="blob blob-5"></div>
+                        <div class="blob blob-6"></div>
+                    </div>
+
+                    <!-- ==================================================
+                             2. FEATURED PROJECTS
+                             ================================================== -->
+                    <section id="projects" class="section-block">
+                        <div class="container">
+                            <div class="glass-surface glass-panel-pad reveal">
+                                <div class="panel-header">
+                                    <div>
+                                        <div class="panel-header-tag">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path
+                                                    d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+                                            </svg>
+                                            <p class="section-label">
+                                                Academic &amp; Dev Work
+                                            </p>
+                                        </div>
+                                        <h2 class="section-heading">
+                                            Featured <em>Projects</em>
+                                        </h2>
+                                        <p class="panel-subtitle">
+                                            A showcase of my academic
+                                            software systems and web
+                                            development projects.
+                                        </p>
+                                    </div>
+
+                                    <span class="glass-badge count-pill">
+                                        4 Systems Built
+                                    </span>
+                                </div>
+
+                                <div id="projects-grid" class="projects-grid"></div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ==================================================
+                             3. ABOUT ME
+                             ================================================== -->
+                    <section id="about" class="section-block">
+                        <div class="container">
+                            <div class="glass-surface glass-panel-pad reveal">
+                                <div class="about-grid">
+                                    <div class="about-photo-col reveal" data-delay="80">
+                                        <div class="glass-card about-arch-card">
+                                            <div class="about-arch-frame">
+                                                <img src="assets/images/about-portrait.jpg"
+                                                    alt="Formal portrait of Rhea Mae Uyangurin" width="640" height="800"
+                                                    loading="lazy" decoding="async" />
+                                            </div>
+                                            <p class="about-motto-script">
+                                                Dream &middot; Code &middot;
+                                                Innovate
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="about-text-col reveal" data-delay="140">
+                                        <div class="panel-header-tag">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                                <circle cx="12" cy="7" r="4" />
+                                            </svg>
+                                            <p class="section-label">
+                                                About Me
+                                            </p>
+                                        </div>
+
+                                        <h2 class="section-heading">
+                                            Building practical software with
+                                            <em>purpose</em>
+                                        </h2>
+
+                                        <div class="about-paragraphs">
+                                            <p>
+                                                I'm a 3rd Year BS
+                                                Information Technology
+                                                student at Davao del Sur
+                                                State College. I love
+                                                exploring technology,
+                                                creating systems, and
+                                                continuously learning to
+                                                become a better developer.
+                                            </p>
+                                            <p>
+                                                From uniform reservation and
+                                                queueing platforms to
+                                                predictive contribution
+                                                ledgers and algorithmic
+                                                scheduling engines, I focus
+                                                on turning real-world
+                                                operational challenges into
+                                                clean, user-centered
+                                                software.
+                                            </p>
+                                            <p>
+                                                In my free time, I enjoy
+                                                dancing, exploring new tech,
+                                                and chasing my dreams.
+                                            </p>
+                                        </div>
+
+                                        <dl class="facts-grid">
+                                            <div class="glass-card fact-card">
+                                                <dt class="fact-label">
+                                                    Degree
+                                                </dt>
+                                                <dd class="fact-value">
+                                                    BS Information
+                                                    Technology
+                                                </dd>
+                                            </div>
+                                            <div class="glass-card fact-card">
+                                                <dt class="fact-label">
+                                                    Institution
+                                                </dt>
+                                                <dd class="fact-value">
+                                                    Davao del Sur State
+                                                    College
+                                                </dd>
+                                            </div>
+                                            <div class="glass-card fact-card">
+                                                <dt class="fact-label">
+                                                    Location
+                                                </dt>
+                                                <dd class="fact-value">
+                                                    Padada, Davao del Sur
+                                                </dd>
+                                            </div>
+                                        </dl>
+
+                                        <div class="about-cta">
+                                            <a href="#projects" class="btn btn-primary">
+                                                <span>
+                                                    Explore Projects
+                                                </span>
+                                                <svg class="arrow-icon" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" aria-hidden="true">
+                                                    <path d="M5 12h14" />
+                                                    <path d="m12 5 7 7-7 7" />
+                                                </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ==================================================
+                             4. TECHNICAL SKILLS
+                             ================================================== -->
+                    <section id="skills" class="section-block">
+                        <div class="container">
+                            <div class="glass-surface glass-panel-pad reveal">
+                                <div class="skills-header">
+                                    <div>
+                                        <p class="section-label">
+                                            &lt;/&gt; Tech Stack
+                                        </p>
+                                        <h2 class="skills-title">
+                                            <span>Technical</span>
+                                            <span class="skills-title-line">
+                                                <span class="skills-title-italic">
+                                                    Skills
+                                                </span>
+                                                <span class="skills-rule" aria-hidden="true"></span>
+                                            </span>
+                                        </h2>
+                                    </div>
+
+                                    <ul id="skills-filter-list" class="skills-filter-list"
+                                        aria-label="Core technologies"></ul>
+                                </div>
+
+                                <div id="skills-grid" class="skills-grid"></div>
+
+                                <div id="scroll-indicator" class="scroll-indicator-wrap">
+                                    <a href="#certificates" aria-label="Scroll to Certificates section"
+                                        class="scroll-indicator-link">
+                                        <span class="scroll-indicator-inner">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                                stroke-linejoin="round" aria-hidden="true">
+                                                <rect x="5" y="2" width="14" height="20" rx="7" />
+                                                <path d="M12 6v4" />
+                                            </svg>
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                                                stroke-linejoin="round" aria-hidden="true">
+                                                <path d="m6 9 6 6 6-6" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ==================================================
+                             5. CERTIFICATES & ACHIEVEMENTS
+                             ================================================== -->
+                    <section id="certificates" class="section-block">
+                        <div class="container">
+                            <div class="glass-surface glass-panel-pad reveal">
+                                <div class="panel-header">
+                                    <div>
+                                        <div class="panel-header-tag">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path
+                                                    d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+                                                <circle cx="12" cy="8" r="6" />
+                                            </svg>
+                                            <p class="section-label">
+                                                Credentials
+                                            </p>
+                                        </div>
+                                        <h2 class="section-heading">
+                                            Certificates &amp;
+                                            <em>Achievements</em>
+                                        </h2>
+                                        <p class="panel-subtitle">
+                                            Academic honors, technical
+                                            workshops, and verified
+                                            milestones.
+                                        </p>
+                                    </div>
+
+                                    <span class="glass-badge count-pill">
+                                        3 Credentials
+                                    </span>
+                                </div>
+
+                                <div id="certs-grid" class="certs-grid"></div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ==================================================
+                             6. CONTACT INFORMATION
+                             ================================================== -->
+                    <section id="contact" class="section-block">
+                        <div class="container">
+                            <div class="glass-surface glass-panel-pad reveal">
+                                <div class="contact-grid">
+                                    <div class="contact-info-col reveal" data-delay="60">
+                                        <div class="panel-header-tag">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                            </svg>
+                                            <p class="section-label">
+                                                Contact Information
+                                            </p>
+                                        </div>
+
+                                        <h2 class="section-heading">
+                                            Get in <em>Touch</em>
+                                        </h2>
+
+                                        <p class="contact-copy">
+                                            Let’s connect! Feel free to
+                                            reach out for collaborations,
+                                            academic or internship
+                                            opportunities, or just to say
+                                            hi.
+                                        </p>
+
+                                        <ul class="contact-list">
+                                            <li>
+                                                <a href="mailto:rheamaeuyangurin@gmail.com"
+                                                    class="glass-card contact-item">
+                                                    <span class="contact-item-icon">
+                                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                                            stroke="currentColor" stroke-width="2"
+                                                            stroke-linecap="round" stroke-linejoin="round"
+                                                            aria-hidden="true">
+                                                            <rect width="20" height="16" x="2" y="4" rx="2" />
+                                                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                                        </svg>
+                                                    </span>
+                                                    <div>
+                                                        <p class="contact-item-label">
+                                                            Email
+                                                        </p>
+                                                        <p class="contact-item-value">
+                                                            rheamaeuyangurin@gmail.com
+                                                        </p>
+                                                    </div>
+                                                </a>
+                                            </li>
+
+                                            <li class="glass-card contact-item">
+                                                <span class="contact-item-icon">
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                        stroke-linejoin="round" aria-hidden="true">
+                                                        <path
+                                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                                        <circle cx="12" cy="10" r="3" />
+                                                    </svg>
+                                                </span>
+                                                <div>
+                                                    <p class="contact-item-label">
+                                                        Location
+                                                    </p>
+                                                    <p class="contact-item-value">
+                                                        Punta Piape, Padada,
+                                                        Davao del Sur
+                                                    </p>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="contact-form-col reveal" data-delay="120">
+                                        <div class="glass-card contact-form-card">
+                                            <form id="contact-form" class="contact-form" novalidate
+                                                aria-label="Contact form">
+                                                <div>
+                                                    <label for="contact-name" class="form-label">
+                                                        Name
+                                                        <span aria-hidden="true">*</span>
+                                                    </label>
+                                                    <input id="contact-name" name="name" type="text" required
+                                                        autocomplete="name" enterkeyhint="next"
+                                                        placeholder="Your full name" class="form-control" />
+                                                    <p id="contact-name-error" class="field-error" hidden></p>
+                                                </div>
+
+                                                <div>
+                                                    <label for="contact-email" class="form-label">
+                                                        Email
+                                                        <span aria-hidden="true">*</span>
+                                                    </label>
+                                                    <input id="contact-email" name="email" type="email" required
+                                                        autocomplete="email" autocorrect="off" autocapitalize="none"
+                                                        spellcheck="false" enterkeyhint="next"
+                                                        placeholder="you@example.com" class="form-control" />
+                                                    <p id="contact-email-error" class="field-error" hidden></p>
+                                                </div>
+
+                                                <div>
+                                                    <label for="contact-message" class="form-label">
+                                                        Message
+                                                        <span aria-hidden="true">*</span>
+                                                    </label>
+                                                    <textarea id="contact-message" name="message" rows="4" required
+                                                        placeholder="Tell me about your project or opportunity..."
+                                                        class="form-control"></textarea>
+                                                    <p id="contact-message-error" class="field-error" hidden></p>
+                                                </div>
+
+                                                <div class="form-footer">
+                                                    <button type="submit" id="contact-submit-btn"
+                                                        class="btn btn-primary">
+                                                        <span>
+                                                            Send Message
+                                                        </span>
+                                                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none"
+                                                            stroke="currentColor" stroke-width="2"
+                                                            stroke-linecap="round" stroke-linejoin="round"
+                                                            aria-hidden="true">
+                                                            <path d="M5 12h14" />
+                                                            <path d="m12 5 7 7-7 7" />
+                                                        </svg>
+                                                    </button>
+
+                                                    <div id="contact-status" role="status" aria-live="polite"
+                                                        class="form-status"></div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </main>
+
+            <footer class="site-footer">
+                <div class="container footer-inner">
+                    <p class="footer-copy">
+                        &copy; <span id="footer-year"></span> Rhea Mae
+                        Uyangurin &middot; Build &middot; Innovate &middot;
+                        Inspire
+                    </p>
+
+                    <a href="#home" class="back-to-top">
+                        <span>Back to Top</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m5 12 7-7 7 7" />
+                            <path d="M12 19V5" />
+                        </svg>
+                    </a>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Project Details Modal -->
+    <dialog id="project-modal" class="editorial-modal" aria-labelledby="project-modal-title" closedby="any">
+        <div id="project-modal-content" class="modal-scroll"></div>
+    </dialog>
+
+    <!-- Skill Details Modal -->
+    <dialog id="skill-modal" class="editorial-modal modal-narrow" aria-labelledby="skill-modal-title" closedby="any">
+        <div id="skill-modal-content" class="modal-scroll"></div>
+    </dialog>
+
+    <!-- Certificate Preview Modal -->
+    <dialog id="certificate-modal" class="editorial-modal" aria-labelledby="certificate-modal-title" closedby="any">
+        <div id="certificate-modal-content" class="modal-scroll"></div>
+    </dialog>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
