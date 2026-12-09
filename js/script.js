@@ -88,6 +88,8 @@
             githubUrl: '',
             liveUrl: '',
         },
+
+
         {
             id: 'lgu-activity-scheduling',
             number: '03',
@@ -117,12 +119,13 @@
             role: 'System Architect & Developer',
             technologies: ['Laravel', 'Algorithm', 'MySQL'],
             outcome: '',
-            image: '',
+            image: 'assets/images/image.png',
             gallery: [],
             imageAlt: 'LGU Activity Scheduling System screenshot',
             githubUrl: '',
-            liveUrl: '',
+            liveUrl: 'https://capstone-0ukr.onrender.com/',
         },
+
         {
             id: 'food-delivery-system',
             number: '04',
@@ -362,7 +365,7 @@
         document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
         try {
             localStorage.setItem('appearance', mode);
-        } catch (e) {}
+        } catch (e) { }
         syncThemeButtons(isDark);
     }
 
@@ -561,19 +564,19 @@
 
             var mediaHtml = hasImg
                 ? '<img src="' +
-                  escapeHtml(project.image) +
-                  '" alt="' +
-                  escapeHtml(project.imageAlt) +
-                  '" width="1200" height="750" loading="lazy" decoding="async" />'
+                escapeHtml(project.image) +
+                '" alt="' +
+                escapeHtml(project.imageAlt) +
+                '" width="1200" height="750" loading="lazy" decoding="async" />'
                 : '<div class="project-placeholder">' +
-                  '<span class="project-placeholder-icon">' +
-                  iconSvg('image') +
-                  '</span>' +
-                  '<p class="project-placeholder-title">' +
-                  escapeHtml(project.title) +
-                  '</p>' +
-                  '<p class="project-placeholder-hint">Add actual screenshot in <code>assets/images/</code></p>' +
-                  '</div>';
+                '<span class="project-placeholder-icon">' +
+                iconSvg('image') +
+                '</span>' +
+                '<p class="project-placeholder-title">' +
+                escapeHtml(project.title) +
+                '</p>' +
+                '<p class="project-placeholder-hint">Add actual screenshot in <code>assets/images/</code></p>' +
+                '</div>';
 
             var techHtml = project.technologies
                 .map(function (tech) {
@@ -661,51 +664,51 @@
                 var hasImg = proj.image.trim().length > 0;
                 var mediaBlock = hasImg
                     ? '<img src="' +
-                      escapeHtml(proj.image) +
-                      '" alt="' +
-                      escapeHtml(proj.imageAlt) +
-                      '" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;" />'
+                    escapeHtml(proj.image) +
+                    '" alt="' +
+                    escapeHtml(proj.imageAlt) +
+                    '" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;" />'
                     : '<div class="project-placeholder" style="aspect-ratio:16/9;">' +
-                      '<span class="project-placeholder-icon">' +
-                      iconSvg('image') +
-                      '</span>' +
-                      '<p class="project-placeholder-title">' +
-                      escapeHtml(proj.title) +
-                      ' Screenshot</p>' +
-                      '<p class="project-placeholder-hint">Place screenshot in <code>assets/images/</code> and set <code>image</code> in <code>js/script.js</code></p>' +
-                      '</div>';
+                    '<span class="project-placeholder-icon">' +
+                    iconSvg('image') +
+                    '</span>' +
+                    '<p class="project-placeholder-title">' +
+                    escapeHtml(proj.title) +
+                    ' Screenshot</p>' +
+                    '<p class="project-placeholder-hint">Place screenshot in <code>assets/images/</code> and set <code>image</code> in <code>js/script.js</code></p>' +
+                    '</div>';
 
                 var objectivesHtml =
                     proj.objectives && proj.objectives.length
                         ? '<div class="modal-section">' +
-                          '<h2 class="section-label">Objectives</h2>' +
-                          '<ul class="modal-bullet-list">' +
-                          proj.objectives
-                              .map(function (o) {
-                                  return (
-                                      '<li class="modal-bullet-item"><span class="modal-bullet-dot" aria-hidden="true"></span><span>' +
-                                      escapeHtml(o) +
-                                      '</span></li>'
-                                  );
-                              })
-                              .join('') +
-                          '</ul></div>'
+                        '<h2 class="section-label">Objectives</h2>' +
+                        '<ul class="modal-bullet-list">' +
+                        proj.objectives
+                            .map(function (o) {
+                                return (
+                                    '<li class="modal-bullet-item"><span class="modal-bullet-dot" aria-hidden="true"></span><span>' +
+                                    escapeHtml(o) +
+                                    '</span></li>'
+                                );
+                            })
+                            .join('') +
+                        '</ul></div>'
                         : '';
 
                 var featuresHtml = proj.features.length
                     ? '<div class="modal-section">' +
-                      '<h2 class="section-label">Key Features</h2>' +
-                      '<ul class="modal-bullet-list two-col">' +
-                      proj.features
-                          .map(function (f) {
-                              return (
-                                  '<li class="modal-bullet-item"><span class="modal-bullet-dot" aria-hidden="true"></span><span>' +
-                                  escapeHtml(f) +
-                                  '</span></li>'
-                              );
-                          })
-                          .join('') +
-                      '</ul></div>'
+                    '<h2 class="section-label">Key Features</h2>' +
+                    '<ul class="modal-bullet-list two-col">' +
+                    proj.features
+                        .map(function (f) {
+                            return (
+                                '<li class="modal-bullet-item"><span class="modal-bullet-dot" aria-hidden="true"></span><span>' +
+                                escapeHtml(f) +
+                                '</span></li>'
+                            );
+                        })
+                        .join('') +
+                    '</ul></div>'
                     : '';
 
                 var techList = proj.technologies
@@ -829,8 +832,8 @@
                 cat.variant === 'dark'
                     ? 'skill-card-dark'
                     : cat.variant === 'khaki'
-                      ? 'skill-card-khaki'
-                      : 'skill-card-light';
+                        ? 'skill-card-khaki'
+                        : 'skill-card-light';
 
             var wave1Fill = isLight
                 ? 'rgba(220, 203, 181, 0.34)'
@@ -1067,12 +1070,12 @@
 
             var verifyLink = hasCredUrl
                 ? '<a href="' +
-                  escapeHtml(cert.credentialUrl) +
-                  '" target="_blank" rel="noopener noreferrer" aria-label="Verify ' +
-                  escapeHtml(cert.title) +
-                  '" class="btn btn-outline btn-sm"><span>Verify</span>' +
-                  iconSvg('external') +
-                  '</a>'
+                escapeHtml(cert.credentialUrl) +
+                '" target="_blank" rel="noopener noreferrer" aria-label="Verify ' +
+                escapeHtml(cert.title) +
+                '" class="btn btn-outline btn-sm"><span>Verify</span>' +
+                iconSvg('external') +
+                '</a>'
                 : '';
 
             return (
@@ -1135,22 +1138,22 @@
                 var previewBlock = hasFile
                     ? isPdf
                         ? '<iframe title="' +
-                          escapeHtml(cert.title) +
-                          ' PDF preview" src="' +
-                          escapeHtml(fileUrl) +
-                          '" style="width:100%;height:460px;border:0;background:var(--ivory);"></iframe>'
+                        escapeHtml(cert.title) +
+                        ' PDF preview" src="' +
+                        escapeHtml(fileUrl) +
+                        '" style="width:100%;height:460px;border:0;background:var(--ivory);"></iframe>'
                         : '<img src="' +
-                          escapeHtml(fileUrl) +
-                          '" alt="' +
-                          escapeHtml(cert.title) +
-                          ' certificate" style="width:100%;max-height:520px;object-fit:contain;display:block;" />'
+                        escapeHtml(fileUrl) +
+                        '" alt="' +
+                        escapeHtml(cert.title) +
+                        ' certificate" style="width:100%;max-height:520px;object-fit:contain;display:block;" />'
                     : '<div class="project-placeholder" style="aspect-ratio:16/10;">' +
-                      '<span class="cert-icon-box" style="width:3.5rem;height:3.5rem;">' +
-                      iconSvg('award') +
-                      '</span>' +
-                      '<p class="project-placeholder-title" style="margin-top:1rem;">Certificate Preview Ready</p>' +
-                      '<p class="project-placeholder-hint">Place your certificate image or PDF in <code>assets/images/</code> and set <code>fileUrl</code> in <code>js/script.js</code>.</p>' +
-                      '</div>';
+                    '<span class="cert-icon-box" style="width:3.5rem;height:3.5rem;">' +
+                    iconSvg('award') +
+                    '</span>' +
+                    '<p class="project-placeholder-title" style="margin-top:1rem;">Certificate Preview Ready</p>' +
+                    '<p class="project-placeholder-hint">Place your certificate image or PDF in <code>assets/images/</code> and set <code>fileUrl</code> in <code>js/script.js</code>.</p>' +
+                    '</div>';
 
                 var actionsHtml = '';
                 if (hasFile || hasCred) {
@@ -1381,11 +1384,11 @@
             );
             var body = encodeURIComponent(
                 'Name: ' +
-                    nameInput.value.trim() +
-                    '\nEmail: ' +
-                    emailInput.value.trim() +
-                    '\n\n' +
-                    msgInput.value.trim()
+                nameInput.value.trim() +
+                '\nEmail: ' +
+                emailInput.value.trim() +
+                '\n\n' +
+                msgInput.value.trim()
             );
             window.location.href =
                 'mailto:' +
