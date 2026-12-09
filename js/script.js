@@ -47,7 +47,7 @@
             role: 'Full-Stack Developer',
             technologies: ['Laravel', 'React', 'MySQL'],
             outcome: '',
-            image: '',
+            image: 'assets/images/uni.png',
             gallery: [],
             imageAlt: 'UNiReserve school uniform reservation system screenshot',
             githubUrl: '',
