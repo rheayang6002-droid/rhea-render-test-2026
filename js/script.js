@@ -82,7 +82,7 @@
             role: 'Full-Stack & Predictive Modeling Developer',
             technologies: ['Laravel', 'Machine Learning', 'MySQL'],
             outcome: '',
-            image: '',
+            image: 'assets/images/e.png',
             gallery: [],
             imageAlt: 'E-MorTabang contribution and prediction system screenshot',
             githubUrl: '',
@@ -127,9 +127,9 @@
         },
 
         {
-            id: 'food-delivery-system',
+            id: 'flexinurse',
             number: '04',
-            title: 'Food Delivery System',
+            title: 'flexinurse',
             subtitle: 'Academic Web Development Project',
             category: 'Web Application',
             shortDescription:
@@ -153,7 +153,7 @@
             role: 'Frontend & Web Developer',
             technologies: ['HTML', 'CSS', 'JavaScript'],
             outcome: '',
-            image: '',
+            image: 'assets/images/nurse.png',
             gallery: [],
             imageAlt: 'Food Delivery System web application screenshot',
             githubUrl: '',
